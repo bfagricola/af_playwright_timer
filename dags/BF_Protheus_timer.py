@@ -6,9 +6,9 @@ import sys
 
 # --- Caminhos de Configuração ---
 os.environ['PATH'] = '/bin:' + os.environ['PATH']
-PATH_TO_PYTHON_BINARY = "/python_bf/playwright_timer/.venv/bin/python"
+PATH_TO_PYTHON_BINARY = "/python_bf/af_playwright_timer/.venv/bin/python"
 # Variável com o caminho do diretório que o script precisa
-DIRETORIO_DO_SCRIPT = "/python_bf/playwright_timer/" 
+DIRETORIO_DO_SCRIPT = "/python_bf/af_playwright_timer/" 
 # ------------------------------
 
 default_args = {
